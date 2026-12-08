@@ -1,23 +1,85 @@
-# Ananya Rajput — Portfolio
+# Ananya Rajput — Developer Portfolio
 
-Next.js 14 (App Router) · TypeScript · Tailwind · Framer Motion · React Three Fiber.
+A modern, interactive developer portfolio built to showcase my projects, technical skills, experience, achievements, and professional journey.
 
-## Run
-    npm install
-    npm run dev          # http://localhost:3000
-    npm run build && npm start
+## Tech Stack
 
-## Edit content
-All content lives in `src/data/` (profile, projects, skills, experience, achievements). Project pages are generated from `projects.ts`.
-To add a project: add an entry to `projects.ts`, a visual in `src/components/visuals/index.tsx`, and its grid size in `src/sections/Projects.tsx`.
+- **Framework:** Next.js 14 (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Animations:** Framer Motion
+- **3D Graphics:** React Three Fiber
 
-## Environment variables (see `.env.example`)
-- `NEXT_PUBLIC_SITE_URL` – canonical URL / sitemap / Open Graph.
-- `RESEND_API_KEY`, `CONTACT_TO_EMAIL`, `CONTACT_FROM_EMAIL` – enable the contact form (server-side only). Without them the form tells visitors the message was NOT sent and links to email.
-- `GITHUB_TOKEN` (optional) – higher GitHub API rate limit.
+## Features
 
-GitHub repos and LeetCode stats are fetched server-side and revalidated hourly; if the APIs are unreachable the page shows a labelled snapshot / self-reported figure.
+- Interactive and responsive UI
+- Project showcase with individual project pages
+- Animated visual elements and transitions
+- GitHub and LeetCode statistics
+- Skills, experience, and achievements sections
+- Resume access and contact form
 
-## Resume
-`public/Ananya_Rajput_Resume.pdf` is your own resume (copied from `D:\Resume\ANANYA__RAJPUT.pdf`). When you update your resume, copy the new PDF over this file with the same name.
-(`scripts/make-resume.js` is an old generator; running it would overwrite your real resume.)
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ananya489/Portfolio.git
+cd Portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+For production:
+
+```bash
+npm run build
+npm start
+```
+
+## Configuration
+
+Create a `.env.local` file using `.env.example`.
+
+Configure the following variables as needed:
+
+- `NEXT_PUBLIC_SITE_URL`
+- `RESEND_API_KEY`
+- `CONTACT_TO_EMAIL`
+- `CONTACT_FROM_EMAIL`
+- `GITHUB_TOKEN` (optional)
+
+## Customization
+
+Portfolio content is managed inside `src/data/`, including:
+
+- Profile
+- Projects
+- Skills
+- Experience
+- Achievements
+
+Update these files to personalize the portfolio.
+
+## Author
+
+**Ananya Rajput**
+
+- GitHub: [@ananya489](https://github.com/ananya489)
+- LeetCode: [@ananya2816](https://leetcode.com/u/ananya2816/)
+
+---
+
+⭐ If you like this project, consider giving the repository a star!
