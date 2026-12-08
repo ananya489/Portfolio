@@ -72,7 +72,11 @@ Portfolio content is managed inside `src/data/`, including:
 - Achievements
 
 Update these files to personalize the portfolio.
+## 🌐 Live Demo
 
+**[View My Portfolio](https://portfolio-nr64.vercel.app/)**
+
+Explore my projects, technical skills, achievements, and professional journey.
 ## Author
 
 **Ananya Rajput**
